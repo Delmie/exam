@@ -1,0 +1,144 @@
+.text-double {
+  display: flex;
+
+}
+.text-double3 {
+  display: flex;
+  gap: 20px;
+}
+.text-double2 {
+  display: flex;
+  text-align: end;
+  margin-top:50px;
+
+}
+
+.rubik-storm-regular {
+  font-family: "Rubik Storm", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 50px;
+  color: blue;
+  margin-top: 30px;
+}
+.rubik-storm-regular2 {
+  font-family: "Rubik Storm", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 50px;
+  color: blue;
+  margin-top: 50px;
+}
+.rubik-storm-regular3 {
+  font-family: "Rubik Storm", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 50px;
+  color: blue;
+  margin-top: 50px;
+  text-align: center;
+  
+}
+
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  color: red; 
+}
+.lobster-regular-h1{
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  color: blue; 
+  text-align: center;
+}
+.lobster-regular-h1:hover{
+  color:red;
+}
+
+.lobster-h3 {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  color: yellow;
+  margin-bottom: 15px;
+  text-align: left;
+}
+.lobster-h3-orange {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  color: orange;
+  margin-top: 30px;
+  text-align: left;
+}
+.epstein {
+  width: 500px;
+  height: 300px;
+  padding: 0;
+  margin: 0;
+  border: 2px solid purple;
+}
+.epstein:hover{
+  transform: scale(1.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.text-2 {
+  background-image: linear-gradient(to right, rgb(252, 120, 120),orange,yellow,green,cyan,blue,purple);
+  width: 1500px;
+  height: 300px;
+  border: 2px solid rgb(48, 190, 48);
+}
+.text-4 {
+  margin-left: 500px;
+}
+.text-5{
+  flex: 1;
+  background-image: linear-gradient(to bottom, rgb(245, 108, 245), cyan);
+  border: 10px solid blue;
+
+}
+.text-6{
+  flex: 1;
+  background-image: linear-gradient(to bottom, cyan, yellow);
+  border: 10px solid red;
+
+}
+.inline{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.photo{
+  width:200px;
+  height:200px;
+}
+.photo:hover{
+  transform: scale(1.2);
+  transition: transform 0.2s ease-in-out;
+}
+.fixed-button {
+  position: fixed;
+  background-image: linear-gradient(to right, rgb(252, 120, 120),orange,yellow,green,cyan,blue,purple);
+    bottom: 30px;    
+    right: 30px;    
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none; 
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.fixed-button:hover{
+  transform: scale(1.2);
+  transition: transform 0.2s ease-in-out;
+  color: red;
+}
